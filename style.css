@@ -1,0 +1,384 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3e8fd;
+}
+
+.section1 {
+    width: 1900px;
+    height: 1200px;
+  padding: 50px 20px;
+  background-image: url( "svg/sectionfon.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.section1-text{
+   margin-left: 100px; 
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 70px;
+}
+
+.nevesty{
+    margin: auto;
+    display: flex;
+    justify-self: center;
+    gap: 50px;
+}
+
+.nevesta{
+    margin: auto;
+    width: 685px;
+    height: 799px;
+    border-radius: 40px;
+    background-color: #FFFFFF;
+}
+
+.nevesta2{
+    margin-left: 70px;
+    margin-top: 50px;
+}
+
+.nevesta-svg{
+    display: flex;
+}
+
+.nevesta-h5{
+    display: flex;
+    gap: 10px;
+}
+
+.nevesta-h5 h5{
+    font-weight: 450;
+    font-size: 16px;
+    line-height: 32px;
+    color: #B19CD7;
+}
+
+.nevesta-p strong{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    color: #181A2F;
+}
+
+.nevesta-p p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #181A2F;
+}
+
+.nevesta-pp p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #181A2F;
+      overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+    .body{
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #f6f2ff, #ffffff);
+      color: #333;
+      padding: 40px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+
+    h2 span {
+      color: #6B3FA0;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      padding: 30px;
+      width: 300px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      background: linear-gradient(to right, #A045F5, #5D2EFF);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 12px 12px 0 0;
+      margin: -30px -30px 20px -30px;
+      font-size: 18px;
+    }
+
+    .price {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .small-text {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      position: relative;
+      padding-left: 25px;
+      font-size: 15px;
+    }
+
+    ul li::before {
+      content: '✔';
+      position: absolute;
+      left: 0;
+      color: #9C4EFF;
+      font-weight: bold;
+    }
+
+    ul li.disabled {
+      color: #bbb;
+    }
+
+    ul li.disabled::before {
+      content: '✘';
+      color: #F36A6A;
+    }
+
+    button {
+      background: linear-gradient(to right, #FFA63D, #FF6C3D);
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .card.disabled {
+      opacity: 0.5;
+    }
+
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #fbeaff, #f3f1ff);
+}
+
+.faq-section {
+  position: relative;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+.faq-wrapper {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.faq-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.faq-left h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #1e1e2f;
+}
+
+.faq-left h2 span {
+  font-size: 40px;
+  color: #b68bf7;
+  vertical-align: top;
+  margin-right: 8px;
+}
+
+.faq-item {
+  background: white;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.faq-question {
+  padding: 18px 24px;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 0 24px 18px;
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+li::before {
+  content: "✔";
+  color: #b68bf7;
+  margin-right: 8px;
+}
+
+.symbol {
+  font-size: 20px;
+  color: #b68bf7;
+}
+
+.faq-right {
+  flex: 0 1 400px;
+  text-align: center;
+}
+
+.faq-right img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.faq-stars .star {
+  position: absolute;
+  color: white;
+  font-size: 30px;
+  opacity: 0.5;
+}
+
+.faq-right img{
+  max-width: 100%;
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+}
+
+.section4{
+  width: 1200px;
+  height: auto;
+  margin: auto;
+  background-image: url("svg/telefonfon.svg");
+      width: 1900px;
+    height: 1200px;
+  padding: 50px 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  position: relative;
+}
+
+.section4-text h4{
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 70px;
+  color: #181A2F;
+}
+
+.section4-text p{
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 36px;
+  color: #6141B8;
+}
+
+.section-img{
+  position: absolute;
+  left: 400px;
+  
+}
+
+.section4-text{
+  position: absolute;
+  left: 1200px;
+}
+
+.section-5{
+    background-image: url("svg/fonnnn.svg");
+  padding: 50px 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.section5{
+  margin: auto;
+  width: 1900px;
+  height: 900px;
+  display: flex;
+}
+
+.section5-text{
+  margin-left: 300px;
+}
+
+.section5-text h4{
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 70px;
+  color: #181A2F;
+}
+
+.fifeminut{
+  display: flex;
+  gap: 30px;
+}
+
+.fifeminut p{
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 36px;
+  color: #181A2F;
+}
+
+.coordinattar{
+  margin-left: 300px;
+  display: flex;
+  gap: 100px;
+}
+
+.coordinat{
+  display: flex;
+  gap: 50px;
+}
+
+.coordinat p{
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 36px;
+}
